@@ -21,4 +21,4 @@ Downsell por R$ 29,99, com a justificativa do preço em destaque. Esta página �
 
 ## Antes de mandar tráfego
 
-Os botões de aceitar e recusar ainda abrem janelinhas explicativas, porque o checkout real de 1 clique da plataforma ainda não foi ligado. Garantia e condições de acesso continuam marcadas na página como exemplos a confirmar. Ligue os links reais de aceitar e recusar da plataforma antes de vender com esta página.
+Os botões de aceitar e recusar são exibidos por uma única instância do widget Sales Funnel da Hotmart, na parte superior da página. O botão perto do final rola a página até esse widget. Configure e teste o funil e as ofertas correspondentes na Hotmart antes de publicar. O widget precisa de uma compra em andamento; abrir o HTML diretamente não inicia esse fluxo. Garantia e condições de acesso continuam marcadas na página como exemplos a confirmar.
